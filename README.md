@@ -64,7 +64,10 @@ I have opened some issues and PRs in many Rust crate repositories:
 
 ## Pull Requests
 <!-- PR-LIST:START -->
-- **rust-lang/rust**: [Add safety requirements for Pattern and Searcher](https://github.com/rust-lang/rust/pull/165681) — 2026-11-10 — state: Open 
+- **rust-lang/rust**: [Add safety section for wasm atomic operations](https://github.com/rust-lang/stdarch/pull/2290) — 2026-11-30 — state: Open
+- **rust-lang/rust**: [Add read(write)_unaligned specification for aarch64 neon](https://github.com/rust-lang/stdarch/pull/2291) — 2026-12-01 — state: Open
+- **rust-lang/rust**: [Add safety section for intrinsic volatile operations](https://github.com/rust-lang/rust/pull/166399) — 2026-11-24 — state: Open
+- **rust-lang/rust**: [Add safety requirements for Pattern and Searcher](https://github.com/rust-lang/rust/pull/165681) — 2026-11-10 — state: Merged
 - **rust-lang/rust**: [Add safety requirements for get_unchecked(_mut) in SliceIndex](https://github.com/rust-lang/rust/pull/165737) — 2026-11-10 — state: Open 
 - **rust-lang/rust**: [make the safety documentation consistent in Ptr module](https://github.com/rust-lang/rust/pull/164241) — 2026-10-13 — state: Merged
 - **rust-lang/rust**: [Add safety section for from_utf8_unchecked/from_raw_parts](https://github.com/rust-lang/rust/pull/165019) — 2026-10-27 — state: Merged
