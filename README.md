@@ -26,7 +26,7 @@ I have opened some issues and PRs in many Rust crate repositories:
 - **rust-lang/rust**: [Add safety requirements for get_unchecked(_mut) in SliceIndex](https://github.com/rust-lang/rust/pull/165737) — 2026-11-10 — state: Open 
 - **rust-lang/rust**: [make the safety documentation consistent in Ptr module](https://github.com/rust-lang/rust/pull/164241) — 2026-10-13 — state: Merged
 - **rust-lang/rust**: [Add safety section for from_utf8_unchecked/from_raw_parts](https://github.com/rust-lang/rust/pull/165019) — 2026-10-27 — state: Merged
-- **rust-lang/rust**: [Follow up PR of distinguish experimental/internal features in rustdoc](https://github.com/rust-lang/rust/pull/165017) — 2026-10-27 — state: Open
+- **rust-lang/rust**: [Follow up PR of distinguish experimental/internal features in rustdoc](https://github.com/rust-lang/rust/pull/165017) — 2026-10-27 — state: Closed
 - **rust-lang/rust**: [remove redundant unsafe](https://github.com/rust-lang/rust/pull/163918) — 2026-10-7 — state: Merged
 - **rust-lang/rust**: [make the safety documentation consistent in task::LocalWaker](https://github.com/rust-lang/rust/pull/164213) — 2026-10-12 — state: Merged
 - **rust-lang/rust**: [Remove ignore-unsafe tidy check in alloc/linklist](https://github.com/rust-lang/rust/pull/163952) — 2026-10-7 — state: Merged
